@@ -14,6 +14,7 @@ I know the basics of Python and networking, and that's where it stops. So I rely
 | [**Photo board**](https://github.com/AskewMisins/photo-board) | Covers faces and wipes hidden details before you post a photo. Everything happens on your phone |
 | [**Cortex**](https://github.com/AskewMisins/cortex) | A music player for your own Navidrome or Jellyfin server. Tap a song and it plays, followed by songs that fit |
 | [**For You Rows for Jellyfin**](https://github.com/AskewMisins/jellyfin-for-you-rows) | Rows on your Jellyfin home screen that suggest what to watch, based on what you've watched |
+| [**Photo archive for Immich**](https://github.com/AskewMisins/immich-photo-archive) | Puts your Immich photos in normal folders by year and month, with the date, place and camera in the name |
 | [**Recipe reader for Mealie**](https://github.com/AskewMisins/mealie-recipe-reader) | Splits recipes into amounts, units and foods, so your shopping list adds up and less food goes to waste |
 
 All of it is free. Use it, change it, share it.
