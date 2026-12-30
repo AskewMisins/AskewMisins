@@ -11,6 +11,7 @@ I know the basics of Python and networking, and that's where it stops. So I rely
 | Project | What it does |
 |---|---|
 | [**Magic Wizard**](https://github.com/AskewMisins/magic-wizard) | Sets up a home server for you, step by step, in plain words. You choose the apps |
+| [**Home server dashboard**](https://github.com/AskewMisins/home-server) | One page on your phone that shows how your home server is doing. Keeps working when Docker is down |
 | [**Photo board**](https://github.com/AskewMisins/photo-board) | Covers faces and wipes hidden details before you post a photo. Everything happens on your phone |
 | [**Cortex**](https://github.com/AskewMisins/cortex) | A music player for your own Navidrome or Jellyfin server. Tap a song and it plays, followed by songs that fit |
 | [**For You Rows for Jellyfin**](https://github.com/AskewMisins/jellyfin-for-you-rows) | Rows on your Jellyfin home screen that suggest what to watch, based on what you've watched |
